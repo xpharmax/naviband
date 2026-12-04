@@ -1,0 +1,77 @@
+{
+  "schema": "heypcb.package.v1",
+  "name": "naviband  by xpharma",
+  "template": "blank-2layer",
+  "createdAt": "2026-12-04T11:58:59.512002+00:00",
+  "source": {
+    "id": "2c8e560ff2f8",
+    "published": true
+  },
+  "licence": null,
+  "attribution": {},
+  "outputs": {
+    "state": "not_carried",
+    "reason": "not_engine_built"
+  },
+  "fab": {
+    "state": "not_carried",
+    "reason": "made_on_request"
+  },
+  "documents": {
+    "files": 0,
+    "bytes": 0
+  },
+  "code": {
+    "folders": [],
+    "files": 0
+  },
+  "publishMarks": {
+    "carry": [],
+    "withheld": 0
+  },
+  "withheld": {
+    "internal": 14,
+    "other": 3,
+    "cache": 97,
+    "product": 17,
+    "threads": 1
+  },
+  "files": [
+    {
+      "path": "design.json",
+      "bytes": 51002,
+      "sha256": "bd5acf13d35ad5e6e55c642203a8a1722d4bd541ea155b41695def3a73e9e49e",
+      "class": "board"
+    },
+    {
+      "path": "naviband-is-a-compact-wearable-pcb-designed-to.kicad_pcb",
+      "bytes": 175687,
+      "sha256": "8f3e3a0fc41c5adabcfd80436236800290b69cdadc9b9d93f9ee51df01bc0530",
+      "class": "board"
+    },
+    {
+      "path": "naviband-is-a-compact-wearable-pcb-designed-to.kicad_pro",
+      "bytes": 9748,
+      "sha256": "b8a57670c19f8341fedcce43d8f86f8ea1106aa7324d3966c6d34fe7654c64db",
+      "class": "board"
+    },
+    {
+      "path": "naviband-is-a-compact-wearable-pcb-designed-to.kicad_sch",
+      "bytes": 801388,
+      "sha256": "937077207e4964d36156930bc354461d78d60561e1bf35f41e2115a944ea091e",
+      "class": "board"
+    },
+    {
+      "path": "naviband-is-a-compact-wearable-pcb-designed-to.overlay.json",
+      "bytes": 119612,
+      "sha256": "77006568e85351b590bc93c778f333439416ea5e0fa3fe3f0a946ec9ddf3a07b",
+      "class": "board"
+    },
+    {
+      "path": "product.json",
+      "bytes": 917,
+      "sha256": "4d89e58339da3624e30c4f52d74d2b7bf630847081703f1d7785eb85cd276055",
+      "class": "product"
+    }
+  ]
+}

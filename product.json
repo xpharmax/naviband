@@ -1,0 +1,48 @@
+{
+  "schema": "heypcb.product.v2",
+  "docRev": 0,
+  "label": "Product",
+  "units": "mm",
+  "fastening": "bonded",
+  "intent": null,
+  "brief": {
+    "who": "Circuit World \u2014 automatically derived enclosure",
+    "decisions": {
+      "derivedBy": "snapshot case warm v2-intent"
+    },
+    "boardPlan": "anchored"
+  },
+  "nodes": [
+    {
+      "id": "n_enclosure",
+      "name": "Enclosure",
+      "type": "case",
+      "transform": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "form": "positive",
+      "blend": 0.0,
+      "visible": true,
+      "locked": false,
+      "origin": "generator",
+      "rev": 0,
+      "part": true,
+      "params": {
+        "schema": "heypcb.mech.v1",
+        "closure": {
+          "kind": "auto"
+        },
+        "accessories": "auto"
+      }
+    }
+  ]
+}

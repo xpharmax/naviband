@@ -1,0 +1,2553 @@
+{
+  "schema": "heypcb.design.v1",
+  "projectId": "2c8e560ff2f8",
+  "title": "naviband  by xpharma",
+  "components": [
+    {
+      "ref": "U1",
+      "lib_id": "HeyPCB_LCSC:RF-BM-ND06",
+      "footprint": "HeyPCB_LCSC:LCC-LGA-54_L24.0-W20.5_RF-BM-ND06",
+      "value": "RF-BM-ND06 PROVISIONAL RF/GND NOT VERIFIED",
+      "mpn": "RF-BM-ND06",
+      "lcsc_id": "C5125838",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 5.815,
+      "price_as_of": "2026-09-29",
+      "sch_x": 430.53,
+      "sch_y": 134.62,
+      "x": 430.53,
+      "y": 134.62,
+      "rotation": 0
+    },
+    {
+      "ref": "U2",
+      "lib_id": "Battery_Management:MCP73831-2-OT",
+      "footprint": "HeyPCB_LCSC:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
+      "value": "MCP73831T-2ACI/OT CHARGE DISABLED UNTIL CELL VERIFIED",
+      "mpn": "MCP73831T-2ACI/OT",
+      "lcsc_id": "C424093",
+      "dnp": false,
+      "nc_pins": [
+        "1"
+      ],
+      "sch_owner": "",
+      "unit_price_usd": 0.6329,
+      "price_as_of": "2026-09-29",
+      "sch_x": 218.44,
+      "sch_y": 62.23,
+      "x": 218.44,
+      "y": 62.23,
+      "rotation": 0
+    },
+    {
+      "ref": "U3",
+      "lib_id": "Regulator_Linear:AP2112K-3.3",
+      "footprint": "HeyPCB_LCSC:SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+      "value": "AP2112K-3.3TRG1 DROPOUT/PULSE BUDGET PENDING",
+      "mpn": "AP2112K-3.3TRG1",
+      "lcsc_id": "C51118",
+      "dnp": false,
+      "nc_pins": [
+        "4"
+      ],
+      "sch_owner": "",
+      "capabilityMa": 600,
+      "unit_price_usd": 0.1577,
+      "price_as_of": "2026-09-29",
+      "sch_x": 29.21,
+      "sch_y": 48.26,
+      "x": 29.21,
+      "y": 48.26,
+      "rotation": 0
+    },
+    {
+      "ref": "U4",
+      "lib_id": "HeyPCB_LCSC:LSM6DS3TR-C",
+      "footprint": "HeyPCB_LCSC:LGA-14_L3.0-W2.5-P0.50-TL",
+      "value": "LSM6DS3TR-C",
+      "mpn": "LSM6DS3TR-C",
+      "lcsc_id": "C967633",
+      "dnp": false,
+      "nc_pins": [
+        "9",
+        "10",
+        "11"
+      ],
+      "sch_owner": "",
+      "unit_price_usd": 1.365,
+      "price_as_of": "2026-09-29",
+      "sch_x": 410.21,
+      "sch_y": 297.18,
+      "x": 410.21,
+      "y": 297.18,
+      "rotation": 0
+    },
+    {
+      "ref": "J1",
+      "lib_id": "HeyPCB_LCSC:USB4110-GF-A",
+      "footprint": "HeyPCB_LCSC:USB-C-SMD_TYPE-C-16P-USB4110-GF-A",
+      "value": "USB4110-GF-A PAD CHECK PENDING",
+      "mpn": "USB4110-GF-A",
+      "lcsc_id": "C5143397",
+      "dnp": false,
+      "nc_pins": [
+        "A6",
+        "A7",
+        "A8",
+        "B6",
+        "B7",
+        "B8"
+      ],
+      "sch_owner": "",
+      "unit_price_usd": 1.3726,
+      "price_as_of": "2026-09-29",
+      "sch_x": 430.53,
+      "sch_y": 31.75,
+      "x": 430.53,
+      "y": 31.75,
+      "rotation": 0
+    },
+    {
+      "ref": "J2",
+      "lib_id": "HeyPCB_LCSC:S2B-PH-SM4-TB",
+      "footprint": "HeyPCB_LCSC:CONN-SMD_P2.00_S2B-PH-SM4-TB-LF-SN",
+      "value": "BATTERY JST PH PLUG/POLARITY PENDING",
+      "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+      "lcsc_id": "C295747",
+      "dnp": false,
+      "nc_pins": [
+        "3",
+        "4"
+      ],
+      "sch_owner": "",
+      "unit_price_usd": 0.2052,
+      "price_as_of": "2026-09-29",
+      "sch_x": 360.68,
+      "sch_y": 57.15,
+      "x": 360.68,
+      "y": 57.15,
+      "rotation": 0
+    },
+    {
+      "ref": "BT1",
+      "lib_id": "Device:Battery_Cell",
+      "value": "PLACEHOLDER PROTECTED 1S CELL OFFBOARD NO CHARGE RATING",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 280.67,
+      "sch_y": 62.23,
+      "x": 280.67,
+      "y": 62.23,
+      "rotation": 0
+    },
+    {
+      "ref": "M1",
+      "lib_id": "Motor:Motor_DC",
+      "value": "PLACEHOLDER 3V 85mA NOMINAL STALL UNKNOWN LEFT",
+      "mpn": "LCM0720A3134F",
+      "lcsc_id": "C2895081",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "currentMa": 85,
+      "unit_price_usd": 0.5304,
+      "price_as_of": "2026-09-29",
+      "sch_x": 96.52,
+      "sch_y": 140.97,
+      "x": 96.52,
+      "y": 140.97,
+      "rotation": 0
+    },
+    {
+      "ref": "M2",
+      "lib_id": "Motor:Motor_DC",
+      "value": "PLACEHOLDER 3V 85mA NOMINAL STALL UNKNOWN RIGHT",
+      "mpn": "LCM0720A3134F",
+      "lcsc_id": "C2895081",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "currentMa": 85,
+      "unit_price_usd": 0.5304,
+      "price_as_of": "2026-09-29",
+      "sch_x": 97.79,
+      "sch_y": 285.75,
+      "x": 97.79,
+      "y": 285.75,
+      "rotation": 0
+    },
+    {
+      "ref": "J4",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "PROVISIONAL LEFT MOTOR 2-PIN TERMINATION",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 44.45,
+      "sch_y": 113.03,
+      "x": 44.45,
+      "y": 113.03,
+      "rotation": 0
+    },
+    {
+      "ref": "J5",
+      "lib_id": "Connector_Generic:Conn_01x02",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "value": "PROVISIONAL RIGHT MOTOR 2-PIN TERMINATION",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 44.45,
+      "sch_y": 256.54,
+      "x": 44.45,
+      "y": 256.54,
+      "rotation": 0
+    },
+    {
+      "ref": "Q1",
+      "lib_id": "HeyPCB_LCSC:AO3400A",
+      "footprint": "HeyPCB_Verified:SOT95P280X125-3N",
+      "value": "AO3400A LEFT MOTOR STALL UNKNOWN",
+      "mpn": "AO3400A",
+      "lcsc_id": "C20917",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0846,
+      "price_as_of": "2026-09-29",
+      "sch_x": 279.4,
+      "sch_y": 332.74,
+      "x": 279.4,
+      "y": 332.74,
+      "rotation": 0
+    },
+    {
+      "ref": "Q2",
+      "lib_id": "HeyPCB_LCSC:AO3400A",
+      "footprint": "HeyPCB_Verified:SOT95P280X125-3N",
+      "value": "AO3400A RIGHT MOTOR STALL UNKNOWN",
+      "mpn": "AO3400A",
+      "lcsc_id": "C20917",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0846,
+      "price_as_of": "2026-09-29",
+      "sch_x": 280.67,
+      "sch_y": 279.4,
+      "x": 280.67,
+      "y": 279.4,
+      "rotation": 0
+    },
+    {
+      "ref": "D1",
+      "lib_id": "Device:D_Schottky",
+      "footprint": "Diode_SMD:D_SMA",
+      "value": "SS14 LEFT FLYBACK PROVISIONAL",
+      "mpn": "SS14",
+      "lcsc_id": "C2480",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.017,
+      "price_as_of": "2026-09-29",
+      "sch_x": 185.42,
+      "sch_y": 109.22,
+      "x": 185.42,
+      "y": 109.22,
+      "rotation": 0
+    },
+    {
+      "ref": "D2",
+      "lib_id": "Device:D_Schottky",
+      "footprint": "Diode_SMD:D_SMA",
+      "value": "SS14 RIGHT FLYBACK PROVISIONAL",
+      "mpn": "SS14",
+      "lcsc_id": "C2480",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.017,
+      "price_as_of": "2026-09-29",
+      "sch_x": 186.69,
+      "sch_y": 254.0,
+      "x": 186.69,
+      "y": 254.0,
+      "rotation": 0
+    },
+    {
+      "ref": "SW1",
+      "lib_id": "Switch:SW_Push",
+      "footprint": "HeyPCB_LCSC:SW-SMD_L3.9-W3.0-P4.45",
+      "value": "TS-1088-AR02016",
+      "mpn": "TS-1088-AR02016",
+      "lcsc_id": "C720477",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0557,
+      "price_as_of": "2026-09-29",
+      "sch_x": 252.73,
+      "sch_y": 148.59,
+      "x": 252.73,
+      "y": 148.59,
+      "rotation": 0
+    },
+    {
+      "ref": "R1",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "5.1k",
+      "mpn": "0402WGF5101TCE",
+      "lcsc_id": "C25905",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0009,
+      "price_as_of": "2026-09-29",
+      "sch_x": 468.63,
+      "sch_y": 36.83,
+      "x": 468.63,
+      "y": 36.83,
+      "rotation": 0
+    },
+    {
+      "ref": "R2",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "5.1k",
+      "mpn": "0402WGF5101TCE",
+      "lcsc_id": "C25905",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0009,
+      "price_as_of": "2026-09-29",
+      "sch_x": 483.87,
+      "sch_y": 36.83,
+      "x": 483.87,
+      "y": 36.83,
+      "rotation": 0
+    },
+    {
+      "ref": "R3",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "4.7k",
+      "mpn": "0402WGF4701TCE",
+      "lcsc_id": "C25900",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0011,
+      "price_as_of": "2026-09-29",
+      "sch_x": 316.23,
+      "sch_y": 125.73,
+      "x": 316.23,
+      "y": 125.73,
+      "rotation": 0
+    },
+    {
+      "ref": "R4",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "4.7k",
+      "mpn": "0402WGF4701TCE",
+      "lcsc_id": "C25900",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0011,
+      "price_as_of": "2026-09-29",
+      "sch_x": 350.52,
+      "sch_y": 125.73,
+      "x": 350.52,
+      "y": 125.73,
+      "rotation": 0
+    },
+    {
+      "ref": "R5",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100k",
+      "mpn": "0402WGF1003TCE",
+      "lcsc_id": "C25741",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.004,
+      "price_as_of": "2026-09-29",
+      "sch_x": 283.21,
+      "sch_y": 161.29,
+      "x": 283.21,
+      "y": 161.29,
+      "rotation": 0
+    },
+    {
+      "ref": "R6",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100k",
+      "mpn": "0402WGF1003TCE",
+      "lcsc_id": "C25741",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.004,
+      "price_as_of": "2026-09-29",
+      "sch_x": 238.76,
+      "sch_y": 328.93,
+      "x": 238.76,
+      "y": 328.93,
+      "rotation": 0
+    },
+    {
+      "ref": "R7",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100k",
+      "mpn": "0402WGF1003TCE",
+      "lcsc_id": "C25741",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.004,
+      "price_as_of": "2026-09-29",
+      "sch_x": 238.76,
+      "sch_y": 276.86,
+      "x": 238.76,
+      "y": 276.86,
+      "rotation": 0
+    },
+    {
+      "ref": "R8",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100k PROVISIONAL ADC",
+      "mpn": "0402WGF1003TCE",
+      "lcsc_id": "C25741",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.004,
+      "price_as_of": "2026-09-29",
+      "sch_x": 234.95,
+      "sch_y": 123.19,
+      "x": 234.95,
+      "y": 123.19,
+      "rotation": 0
+    },
+    {
+      "ref": "R9",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100k PROVISIONAL ADC",
+      "mpn": "0402WGF1003TCE",
+      "lcsc_id": "C25741",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.004,
+      "price_as_of": "2026-09-29",
+      "sch_x": 283.21,
+      "sch_y": 125.73,
+      "x": 283.21,
+      "y": 125.73,
+      "rotation": 0
+    },
+    {
+      "ref": "R10",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "10k DNP PROG PENDING CELL - NOT 2k",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 140.97,
+      "sch_y": 68.58,
+      "x": 140.97,
+      "y": 68.58,
+      "rotation": 0
+    },
+    {
+      "ref": "R11",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100R PROVISIONAL GATE",
+      "mpn": "0402WGF1000TCE",
+      "lcsc_id": "C25076",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0012,
+      "price_as_of": "2026-09-29",
+      "sch_x": 316.23,
+      "sch_y": 170.18,
+      "x": 316.23,
+      "y": 170.18,
+      "rotation": 0
+    },
+    {
+      "ref": "R12",
+      "lib_id": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "value": "100R PROVISIONAL GATE",
+      "mpn": "0402WGF1000TCE",
+      "lcsc_id": "C25076",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0012,
+      "price_as_of": "2026-09-29",
+      "sch_x": 234.95,
+      "sch_y": 220.98,
+      "x": 234.95,
+      "y": 220.98,
+      "rotation": 0
+    },
+    {
+      "ref": "C1",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "value": "100nF",
+      "mpn": "CL05B104KO5NNNC",
+      "lcsc_id": "C1525",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.006,
+      "price_as_of": "2026-09-29",
+      "sch_x": 280.67,
+      "sch_y": 27.94,
+      "x": 280.67,
+      "y": 27.94,
+      "rotation": 0
+    },
+    {
+      "ref": "C2",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "value": "100nF",
+      "mpn": "CL05B104KO5NNNC",
+      "lcsc_id": "C1525",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.006,
+      "price_as_of": "2026-09-29",
+      "sch_x": 220.98,
+      "sch_y": 25.4,
+      "x": 220.98,
+      "y": 25.4,
+      "rotation": 0
+    },
+    {
+      "ref": "C3",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "value": "100nF",
+      "mpn": "CL05B104KO5NNNC",
+      "lcsc_id": "C1525",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.006,
+      "price_as_of": "2026-09-29",
+      "sch_x": 408.94,
+      "sch_y": 266.7,
+      "x": 408.94,
+      "y": 266.7,
+      "rotation": 0
+    },
+    {
+      "ref": "C4",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "value": "100nF",
+      "mpn": "CL05B104KO5NNNC",
+      "lcsc_id": "C1525",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.006,
+      "price_as_of": "2026-09-29",
+      "sch_x": 417.83,
+      "sch_y": 184.15,
+      "x": 417.83,
+      "y": 184.15,
+      "rotation": 0
+    },
+    {
+      "ref": "C5",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "value": "100nF",
+      "mpn": "CL05B104KO5NNNC",
+      "lcsc_id": "C1525",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.006,
+      "price_as_of": "2026-09-29",
+      "sch_x": 425.45,
+      "sch_y": 266.7,
+      "x": 425.45,
+      "y": 266.7,
+      "rotation": 0
+    },
+    {
+      "ref": "C6",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF 10V",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 20.32,
+      "sch_y": 25.4,
+      "x": 20.32,
+      "y": 25.4,
+      "rotation": 0
+    },
+    {
+      "ref": "C7",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF 10V",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 240.03,
+      "sch_y": 25.4,
+      "x": 240.03,
+      "y": 25.4,
+      "rotation": 0
+    },
+    {
+      "ref": "C8",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF 10V",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 347.98,
+      "sch_y": 27.94,
+      "x": 347.98,
+      "y": 27.94,
+      "rotation": 0
+    },
+    {
+      "ref": "C9",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF 10V",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 39.37,
+      "sch_y": 25.4,
+      "x": 39.37,
+      "y": 25.4,
+      "rotation": 0
+    },
+    {
+      "ref": "C10",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF PROVISIONAL MOTOR BULK",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 97.79,
+      "sch_y": 207.01,
+      "x": 97.79,
+      "y": 207.01,
+      "rotation": 0
+    },
+    {
+      "ref": "C11",
+      "lib_id": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "value": "10uF PROVISIONAL MOTOR BULK",
+      "mpn": "CL10A106KP8NNNC",
+      "lcsc_id": "C19702",
+      "dnp": true,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0.0824,
+      "price_as_of": "2026-09-29",
+      "sch_x": 154.94,
+      "sch_y": 207.01,
+      "x": 154.94,
+      "y": 207.01,
+      "rotation": 0
+    },
+    {
+      "ref": "TP1",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "3V3 SWD_VREF",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 82.55,
+      "sch_y": 36.83,
+      "x": 82.55,
+      "y": 36.83,
+      "rotation": 0
+    },
+    {
+      "ref": "TP2",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "VBAT",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 279.4,
+      "sch_y": 87.63,
+      "x": 279.4,
+      "y": 87.63,
+      "rotation": 0
+    },
+    {
+      "ref": "TP3",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "GND SWD_GND",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 323.85,
+      "sch_y": 259.08,
+      "x": 323.85,
+      "y": 259.08,
+      "rotation": 0
+    },
+    {
+      "ref": "TP4",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "SWDIO",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 496.57,
+      "sch_y": 151.13,
+      "x": 496.57,
+      "y": 151.13,
+      "rotation": 0
+    },
+    {
+      "ref": "TP5",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "SWCLK",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 483.87,
+      "sch_y": 151.13,
+      "x": 483.87,
+      "y": 151.13,
+      "rotation": 0
+    },
+    {
+      "ref": "TP6",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "RESET PENDING MODULE PIN",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": true,
+      "in_bom": false,
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 342.9,
+      "sch_y": 259.08,
+      "x": 342.9,
+      "y": 259.08,
+      "rotation": 0,
+      "nc_pins": [
+        "1"
+      ]
+    },
+    {
+      "ref": "TP7",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "SDA",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 323.85,
+      "sch_y": 281.94,
+      "x": 323.85,
+      "y": 281.94,
+      "rotation": 0
+    },
+    {
+      "ref": "TP8",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "SCL",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 342.9,
+      "sch_y": 281.94,
+      "x": 342.9,
+      "y": 281.94,
+      "rotation": 0
+    },
+    {
+      "ref": "TP9",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "MOTOR_LEFT_PWM",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 349.25,
+      "sch_y": 152.4,
+      "x": 349.25,
+      "y": 152.4,
+      "rotation": 0
+    },
+    {
+      "ref": "TP10",
+      "lib_id": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_1.0x1.0mm",
+      "value": "MOTOR_RIGHT_PWM",
+      "mpn": "",
+      "lcsc_id": "",
+      "dnp": false,
+      "in_bom": false,
+      "nc_pins": [],
+      "sch_owner": "",
+      "unit_price_usd": 0,
+      "price_as_of": "2026-09-29",
+      "sch_x": 281.94,
+      "sch_y": 201.93,
+      "x": 281.94,
+      "y": 201.93,
+      "rotation": 0
+    },
+    {
+      "ref": "#PWR001",
+      "lib_id": "power:VCC",
+      "value": "VBAT",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 280.67,
+        "y": 54.61
+      },
+      "sch_x": 280.67,
+      "sch_y": 54.61,
+      "x": 280.67,
+      "y": 54.61,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "BT1.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR002",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 280.67,
+        "y": 67.31
+      },
+      "sch_x": 280.67,
+      "sch_y": 67.31,
+      "x": 280.67,
+      "y": 67.31,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "BT1.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR003",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 281.94,
+        "y": 340.36
+      },
+      "sch_x": 281.94,
+      "sch_y": 340.36,
+      "x": 281.94,
+      "y": 340.36,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "Q1.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR004",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 283.21,
+        "y": 287.02
+      },
+      "sch_x": 283.21,
+      "sch_y": 287.02,
+      "x": 283.21,
+      "y": 287.02,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "Q2.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR005",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 468.63,
+        "y": 43.18
+      },
+      "sch_x": 468.63,
+      "sch_y": 43.18,
+      "x": 468.63,
+      "y": 43.18,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R1.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR006",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 483.87,
+        "y": 43.18
+      },
+      "sch_x": 483.87,
+      "sch_y": 43.18,
+      "x": 483.87,
+      "y": 43.18,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R2.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR007",
+      "lib_id": "power:VCC",
+      "value": "3V3",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 283.21,
+        "y": 167.64
+      },
+      "sch_x": 283.21,
+      "sch_y": 167.64,
+      "x": 283.21,
+      "y": 167.64,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R5.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR008",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 238.76,
+        "y": 335.28
+      },
+      "sch_x": 238.76,
+      "sch_y": 335.28,
+      "x": 238.76,
+      "y": 335.28,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R6.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR009",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 238.76,
+        "y": 283.21
+      },
+      "sch_x": 238.76,
+      "sch_y": 283.21,
+      "x": 238.76,
+      "y": 283.21,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R7.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR010",
+      "lib_id": "power:VCC",
+      "value": "VBAT",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 234.95,
+        "y": 116.84
+      },
+      "sch_x": 234.95,
+      "sch_y": 116.84,
+      "x": 234.95,
+      "y": 116.84,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R8.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR011",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 283.21,
+        "y": 132.08
+      },
+      "sch_x": 283.21,
+      "sch_y": 132.08,
+      "x": 283.21,
+      "y": 132.08,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R9.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR012",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 280.67,
+        "y": 34.29
+      },
+      "sch_x": 280.67,
+      "sch_y": 34.29,
+      "x": 280.67,
+      "y": 34.29,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C1.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR013",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 220.98,
+        "y": 31.75
+      },
+      "sch_x": 220.98,
+      "sch_y": 31.75,
+      "x": 220.98,
+      "y": 31.75,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C2.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR014",
+      "lib_id": "power:VCC",
+      "value": "3V3",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 408.94,
+        "y": 260.35
+      },
+      "sch_x": 408.94,
+      "sch_y": 260.35,
+      "x": 408.94,
+      "y": 260.35,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C3.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR015",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 408.94,
+        "y": 273.05
+      },
+      "sch_x": 408.94,
+      "sch_y": 273.05,
+      "x": 408.94,
+      "y": 273.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C3.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR016",
+      "lib_id": "power:VCC",
+      "value": "3V3",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 417.83,
+        "y": 177.8
+      },
+      "sch_x": 417.83,
+      "sch_y": 177.8,
+      "x": 417.83,
+      "y": 177.8,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C4.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR017",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 417.83,
+        "y": 190.5
+      },
+      "sch_x": 417.83,
+      "sch_y": 190.5,
+      "x": 417.83,
+      "y": 190.5,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C4.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR018",
+      "lib_id": "power:VCC",
+      "value": "3V3",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 425.45,
+        "y": 260.35
+      },
+      "sch_x": 425.45,
+      "sch_y": 260.35,
+      "x": 425.45,
+      "y": 260.35,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C5.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR019",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 425.45,
+        "y": 273.05
+      },
+      "sch_x": 425.45,
+      "sch_y": 273.05,
+      "x": 425.45,
+      "y": 273.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C5.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR020",
+      "lib_id": "power:VCC",
+      "value": "VBAT",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 20.32,
+        "y": 19.05
+      },
+      "sch_x": 20.32,
+      "sch_y": 19.05,
+      "x": 20.32,
+      "y": 19.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C6.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR021",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 20.32,
+        "y": 31.75
+      },
+      "sch_x": 20.32,
+      "sch_y": 31.75,
+      "x": 20.32,
+      "y": 31.75,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C6.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR022",
+      "lib_id": "power:VCC",
+      "value": "VBAT",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 240.03,
+        "y": 19.05
+      },
+      "sch_x": 240.03,
+      "sch_y": 19.05,
+      "x": 240.03,
+      "y": 19.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C7.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR023",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 240.03,
+        "y": 31.75
+      },
+      "sch_x": 240.03,
+      "sch_y": 31.75,
+      "x": 240.03,
+      "y": 31.75,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C7.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR024",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 347.98,
+        "y": 34.29
+      },
+      "sch_x": 347.98,
+      "sch_y": 34.29,
+      "x": 347.98,
+      "y": 34.29,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C8.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR025",
+      "lib_id": "power:VCC",
+      "value": "3V3",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 39.37,
+        "y": 19.05
+      },
+      "sch_x": 39.37,
+      "sch_y": 19.05,
+      "x": 39.37,
+      "y": 19.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C9.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR026",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 39.37,
+        "y": 31.75
+      },
+      "sch_x": 39.37,
+      "sch_y": 31.75,
+      "x": 39.37,
+      "y": 31.75,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C9.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR027",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 97.79,
+        "y": 213.36
+      },
+      "sch_x": 97.79,
+      "sch_y": 213.36,
+      "x": 97.79,
+      "y": 213.36,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C10.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR028",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 154.94,
+        "y": 213.36
+      },
+      "sch_x": 154.94,
+      "sch_y": 213.36,
+      "x": 154.94,
+      "y": 213.36,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C11.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR029",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 323.85,
+        "y": 261.62
+      },
+      "sch_x": 323.85,
+      "sch_y": 261.62,
+      "x": 323.85,
+      "y": 261.62,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "TP3.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR030",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 163.83,
+        "y": 5.08
+      },
+      "sch_x": 163.83,
+      "sch_y": 5.08,
+      "x": 163.83,
+      "y": 5.08,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "R10.2",
+      "sch_auto": false
+    },
+    {
+      "ref": "#PWR031",
+      "lib_id": "power:VCC",
+      "value": "VBAT",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 220.98,
+        "y": 19.05
+      },
+      "sch_x": 220.98,
+      "sch_y": 19.05,
+      "x": 220.98,
+      "y": 19.05,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "C2.1",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR032",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 218.44,
+        "y": 72.39
+      },
+      "sch_x": 218.44,
+      "sch_y": 72.39,
+      "x": 218.44,
+      "y": 72.39,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "U2.2",
+      "sch_auto": true
+    },
+    {
+      "ref": "#PWR033",
+      "lib_id": "power:GND",
+      "value": "GND",
+      "sch_only": true,
+      "footprint": "",
+      "sch": {
+        "x": 29.21,
+        "y": 58.42
+      },
+      "sch_x": 29.21,
+      "sch_y": 58.42,
+      "x": 29.21,
+      "y": 58.42,
+      "rotation": 0,
+      "sch_pinned": true,
+      "sch_owner": "U3.2",
+      "sch_auto": true
+    }
+  ],
+  "nets": [
+    {
+      "name": "3V3",
+      "pins": [
+        "C3.1",
+        "C4.1",
+        "C5.1",
+        "C9.1",
+        "R3.2",
+        "R4.2",
+        "R5.2",
+        "TP1.1",
+        "U1.2",
+        "U3.5",
+        "U4.5",
+        "U4.8",
+        "U4.12"
+      ]
+    },
+    {
+      "name": "BAT_ADC",
+      "pins": [
+        "R8.2",
+        "R9.1",
+        "U1.44"
+      ]
+    },
+    {
+      "name": "BUTTON",
+      "pins": [
+        "R5.1",
+        "SW1.1",
+        "U1.48"
+      ]
+    },
+    {
+      "name": "CHARGE_PROG_DNP",
+      "pins": [
+        "R10.1",
+        "U2.5"
+      ]
+    },
+    {
+      "name": "GATE_LEFT",
+      "pins": [
+        "Q1.1",
+        "R11.2",
+        "R6.1"
+      ]
+    },
+    {
+      "name": "GATE_RIGHT",
+      "pins": [
+        "Q2.1",
+        "R12.2",
+        "R7.1"
+      ]
+    },
+    {
+      "name": "GND",
+      "pins": [
+        "BT1.2",
+        "C1.2",
+        "C10.2",
+        "C11.2",
+        "C2.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C9.2",
+        "J1.8",
+        "J1.9",
+        "J1.10",
+        "J1.11",
+        "J1.A1B12",
+        "J1.B1A12",
+        "J2.2",
+        "Q1.2",
+        "Q2.2",
+        "R1.2",
+        "R10.2",
+        "R2.2",
+        "R6.2",
+        "R7.2",
+        "R9.2",
+        "SW1.2",
+        "TP3.1",
+        "U2.2",
+        "U3.2",
+        "U4.1",
+        "U4.2",
+        "U4.3",
+        "U4.6",
+        "U4.7"
+      ]
+    },
+    {
+      "name": "I2C_SCL",
+      "pins": [
+        "R4.1",
+        "TP8.1",
+        "U1.46",
+        "U4.13"
+      ]
+    },
+    {
+      "name": "I2C_SDA",
+      "pins": [
+        "R3.1",
+        "TP7.1",
+        "U1.45",
+        "U4.14"
+      ]
+    },
+    {
+      "name": "IMU_INT1",
+      "pins": [
+        "U1.47",
+        "U4.4"
+      ]
+    },
+    {
+      "name": "MOTOR_LEFT_LOW",
+      "pins": [
+        "D1.2",
+        "J4.2",
+        "M1.2",
+        "Q1.3"
+      ]
+    },
+    {
+      "name": "MOTOR_LEFT_PWM",
+      "pins": [
+        "R11.1",
+        "TP9.1",
+        "U1.49"
+      ]
+    },
+    {
+      "name": "MOTOR_RIGHT_LOW",
+      "pins": [
+        "D2.2",
+        "J5.2",
+        "M2.2",
+        "Q2.3"
+      ]
+    },
+    {
+      "name": "MOTOR_RIGHT_PWM",
+      "pins": [
+        "R12.1",
+        "TP10.1",
+        "U1.50"
+      ]
+    },
+    {
+      "name": "MOTOR_SUPPLY_PENDING",
+      "pins": [
+        "C10.1",
+        "C11.1",
+        "D1.1",
+        "D2.1",
+        "J4.1",
+        "J5.1",
+        "M1.1",
+        "M2.1"
+      ]
+    },
+    {
+      "name": "SWCLK",
+      "pins": [
+        "TP5.1",
+        "U1.22"
+      ]
+    },
+    {
+      "name": "SWDIO",
+      "pins": [
+        "TP4.1",
+        "U1.21"
+      ]
+    },
+    {
+      "name": "USB_5V",
+      "pins": [
+        "C1.1",
+        "C8.1",
+        "J1.A4B9",
+        "J1.B4A9",
+        "U2.4"
+      ]
+    },
+    {
+      "name": "USB_CC1",
+      "pins": [
+        "J1.A5",
+        "R1.1"
+      ]
+    },
+    {
+      "name": "USB_CC2",
+      "pins": [
+        "J1.B5",
+        "R2.1"
+      ]
+    },
+    {
+      "name": "VBAT",
+      "pins": [
+        "BT1.1",
+        "C2.1",
+        "C6.1",
+        "C7.1",
+        "J2.1",
+        "R8.1",
+        "TP2.1",
+        "U2.3",
+        "U3.1",
+        "U3.3"
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "id": "w_7087948c462c",
+      "net": "SWCLK",
+      "pts": [
+        {
+          "x": 483.87,
+          "y": 151.13
+        },
+        {
+          "x": 483.87,
+          "y": 153.67
+        },
+        {
+          "x": 469.9,
+          "y": 153.67
+        },
+        {
+          "x": 469.9,
+          "y": 134.62
+        },
+        {
+          "x": 462.28,
+          "y": 134.62
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_41eef2366aca",
+      "net": "SWDIO",
+      "pts": [
+        {
+          "x": 496.57,
+          "y": 151.13
+        },
+        {
+          "x": 496.57,
+          "y": 153.67
+        },
+        {
+          "x": 485.14,
+          "y": 153.67
+        },
+        {
+          "x": 485.14,
+          "y": 137.16
+        },
+        {
+          "x": 462.28,
+          "y": 137.16
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_0a90b56bdc28",
+      "net": "USB_CC1",
+      "pts": [
+        {
+          "x": 421.64,
+          "y": 22.86
+        },
+        {
+          "x": 411.48,
+          "y": 22.86
+        },
+        {
+          "x": 411.48,
+          "y": 13.97
+        },
+        {
+          "x": 468.63,
+          "y": 13.97
+        },
+        {
+          "x": 468.63,
+          "y": 33.02
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_d37832ae6cf1",
+      "net": "USB_CC2",
+      "pts": [
+        {
+          "x": 421.64,
+          "y": 33.02
+        },
+        {
+          "x": 410.21,
+          "y": 33.02
+        },
+        {
+          "x": 410.21,
+          "y": 12.7
+        },
+        {
+          "x": 483.87,
+          "y": 12.7
+        },
+        {
+          "x": 483.87,
+          "y": 33.02
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_f86c42b6ca0f",
+      "net": "CHARGE_PROG_DNP",
+      "pts": [
+        {
+          "x": 140.97,
+          "y": 64.77
+        },
+        {
+          "x": 208.28,
+          "y": 64.77
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_0bd7022c364b",
+      "net": "GATE_RIGHT",
+      "pts": [
+        {
+          "x": 275.59,
+          "y": 279.4
+        },
+        {
+          "x": 273.05,
+          "y": 279.4
+        },
+        {
+          "x": 273.05,
+          "y": 270.51
+        },
+        {
+          "x": 238.76,
+          "y": 270.51
+        },
+        {
+          "x": 238.76,
+          "y": 273.05
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_935e0fd5720e",
+      "net": "GATE_RIGHT",
+      "pts": [
+        {
+          "x": 238.76,
+          "y": 273.05
+        },
+        {
+          "x": 238.76,
+          "y": 270.51
+        },
+        {
+          "x": 234.95,
+          "y": 270.51
+        },
+        {
+          "x": 234.95,
+          "y": 224.79
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_7a8bfdcf45ea",
+      "net": "MOTOR_LEFT_PWM",
+      "pts": [
+        {
+          "x": 316.23,
+          "y": 166.37
+        },
+        {
+          "x": 316.23,
+          "y": 163.83
+        },
+        {
+          "x": 349.25,
+          "y": 163.83
+        },
+        {
+          "x": 349.25,
+          "y": 152.4
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_c9edfabee827",
+      "net": "MOTOR_LEFT_PWM",
+      "pts": [
+        {
+          "x": 349.25,
+          "y": 152.4
+        },
+        {
+          "x": 349.25,
+          "y": 154.94
+        },
+        {
+          "x": 374.65,
+          "y": 154.94
+        },
+        {
+          "x": 374.65,
+          "y": 134.62
+        },
+        {
+          "x": 398.78,
+          "y": 134.62
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_d890a389f57f",
+      "net": "BUTTON",
+      "pts": [
+        {
+          "x": 283.21,
+          "y": 157.48
+        },
+        {
+          "x": 283.21,
+          "y": 154.94
+        },
+        {
+          "x": 245.11,
+          "y": 154.94
+        },
+        {
+          "x": 245.11,
+          "y": 148.59
+        },
+        {
+          "x": 247.65,
+          "y": 148.59
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_7c0cdaf5514b",
+      "net": "BUTTON",
+      "pts": [
+        {
+          "x": 283.21,
+          "y": 157.48
+        },
+        {
+          "x": 283.21,
+          "y": 139.7
+        },
+        {
+          "x": 373.38,
+          "y": 139.7
+        },
+        {
+          "x": 373.38,
+          "y": 132.08
+        },
+        {
+          "x": 398.78,
+          "y": 132.08
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_7893947b8f39",
+      "net": "BAT_ADC",
+      "pts": [
+        {
+          "x": 234.95,
+          "y": 127.0
+        },
+        {
+          "x": 234.95,
+          "y": 129.54
+        },
+        {
+          "x": 280.67,
+          "y": 129.54
+        },
+        {
+          "x": 280.67,
+          "y": 119.38
+        },
+        {
+          "x": 283.21,
+          "y": 119.38
+        },
+        {
+          "x": 283.21,
+          "y": 121.92
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_9b6ac7f60105",
+      "net": "BAT_ADC",
+      "pts": [
+        {
+          "x": 283.21,
+          "y": 121.92
+        },
+        {
+          "x": 283.21,
+          "y": 106.68
+        },
+        {
+          "x": 396.24,
+          "y": 106.68
+        },
+        {
+          "x": 396.24,
+          "y": 121.92
+        },
+        {
+          "x": 398.78,
+          "y": 121.92
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_167b521502a5",
+      "net": "GATE_LEFT",
+      "pts": [
+        {
+          "x": 274.32,
+          "y": 332.74
+        },
+        {
+          "x": 271.78,
+          "y": 332.74
+        },
+        {
+          "x": 271.78,
+          "y": 322.58
+        },
+        {
+          "x": 238.76,
+          "y": 322.58
+        },
+        {
+          "x": 238.76,
+          "y": 325.12
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_b5d332bcf9b1",
+      "net": "GATE_LEFT",
+      "pts": [
+        {
+          "x": 274.32,
+          "y": 332.74
+        },
+        {
+          "x": 271.78,
+          "y": 332.74
+        },
+        {
+          "x": 271.78,
+          "y": 176.53
+        },
+        {
+          "x": 316.23,
+          "y": 176.53
+        },
+        {
+          "x": 316.23,
+          "y": 173.99
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_bff11fcc4b8d",
+      "net": "USB_5V",
+      "pts": [
+        {
+          "x": 280.67,
+          "y": 24.13
+        },
+        {
+          "x": 347.98,
+          "y": 24.13
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_48439fdbfea6",
+      "net": "USB_5V",
+      "pts": [
+        {
+          "x": 280.67,
+          "y": 24.13
+        },
+        {
+          "x": 280.67,
+          "y": 21.59
+        },
+        {
+          "x": 242.57,
+          "y": 21.59
+        },
+        {
+          "x": 242.57,
+          "y": 52.07
+        },
+        {
+          "x": 218.44,
+          "y": 52.07
+        },
+        {
+          "x": 218.44,
+          "y": 54.61
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_1f0f05dcda66",
+      "net": "USB_5V",
+      "pts": [
+        {
+          "x": 347.98,
+          "y": 24.13
+        },
+        {
+          "x": 347.98,
+          "y": 22.23
+        },
+        {
+          "x": 419.1,
+          "y": 22.23
+        },
+        {
+          "x": 419.1,
+          "y": 20.32
+        },
+        {
+          "x": 421.64,
+          "y": 20.32
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_729b0f560618",
+      "net": "USB_5V",
+      "pts": [
+        {
+          "x": 421.64,
+          "y": 20.32
+        },
+        {
+          "x": 414.02,
+          "y": 20.32
+        },
+        {
+          "x": 414.02,
+          "y": 43.18
+        },
+        {
+          "x": 421.64,
+          "y": 43.18
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_890fcc7d532e",
+      "net": "MOTOR_RIGHT_LOW",
+      "pts": [
+        {
+          "x": 190.5,
+          "y": 254.0
+        },
+        {
+          "x": 193.04,
+          "y": 254.0
+        },
+        {
+          "x": 193.04,
+          "y": 271.78
+        },
+        {
+          "x": 283.21,
+          "y": 271.78
+        },
+        {
+          "x": 283.21,
+          "y": 274.32
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_dc88ff429a6b",
+      "net": "MOTOR_RIGHT_LOW",
+      "pts": [
+        {
+          "x": 190.5,
+          "y": 254.0
+        },
+        {
+          "x": 193.04,
+          "y": 254.0
+        },
+        {
+          "x": 193.04,
+          "y": 295.91
+        },
+        {
+          "x": 97.79,
+          "y": 295.91
+        },
+        {
+          "x": 97.79,
+          "y": 293.37
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_e851277de388",
+      "net": "MOTOR_RIGHT_LOW",
+      "pts": [
+        {
+          "x": 97.79,
+          "y": 293.37
+        },
+        {
+          "x": 97.79,
+          "y": 295.91
+        },
+        {
+          "x": 36.83,
+          "y": 295.91
+        },
+        {
+          "x": 36.83,
+          "y": 259.08
+        },
+        {
+          "x": 39.37,
+          "y": 259.08
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_d46563666f92",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 97.79,
+          "y": 203.2
+        },
+        {
+          "x": 154.94,
+          "y": 203.2
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_9e270ee2c344",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 154.94,
+          "y": 203.2
+        },
+        {
+          "x": 154.94,
+          "y": 200.66
+        },
+        {
+          "x": 180.34,
+          "y": 200.66
+        },
+        {
+          "x": 180.34,
+          "y": 254.0
+        },
+        {
+          "x": 182.88,
+          "y": 254.0
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_bcddd30c02f1",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 97.79,
+          "y": 203.2
+        },
+        {
+          "x": 97.79,
+          "y": 171.45
+        },
+        {
+          "x": 99.06,
+          "y": 171.45
+        },
+        {
+          "x": 99.06,
+          "y": 133.35
+        },
+        {
+          "x": 96.52,
+          "y": 133.35
+        },
+        {
+          "x": 96.52,
+          "y": 135.89
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_6d1566b34417",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 96.52,
+          "y": 135.89
+        },
+        {
+          "x": 96.52,
+          "y": 110.49
+        },
+        {
+          "x": 36.83,
+          "y": 110.49
+        },
+        {
+          "x": 36.83,
+          "y": 113.03
+        },
+        {
+          "x": 39.37,
+          "y": 113.03
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_bf5613e967a1",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 97.79,
+          "y": 203.2
+        },
+        {
+          "x": 97.79,
+          "y": 200.66
+        },
+        {
+          "x": 100.33,
+          "y": 200.66
+        },
+        {
+          "x": 100.33,
+          "y": 278.13
+        },
+        {
+          "x": 97.79,
+          "y": 278.13
+        },
+        {
+          "x": 97.79,
+          "y": 280.67
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_a865b2c7083a",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 97.79,
+          "y": 280.67
+        },
+        {
+          "x": 97.79,
+          "y": 254.0
+        },
+        {
+          "x": 36.83,
+          "y": 254.0
+        },
+        {
+          "x": 36.83,
+          "y": 256.54
+        },
+        {
+          "x": 39.37,
+          "y": 256.54
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "w_c3a53223b457",
+      "net": "MOTOR_SUPPLY_PENDING",
+      "pts": [
+        {
+          "x": 96.52,
+          "y": 135.89
+        },
+        {
+          "x": 96.52,
+          "y": 133.35
+        },
+        {
+          "x": 179.07,
+          "y": 133.35
+        },
+        {
+          "x": 179.07,
+          "y": 109.22
+        },
+        {
+          "x": 181.61,
+          "y": 109.22
+        }
+      ],
+      "auto": true
+    }
+  ],
+  "texts": [],
+  "constraints": [],
+  "rules": {},
+  "netClasses": [],
+  "outline": {
+    "kind": "rect",
+    "params": {
+      "width": 38.0,
+      "height": 44.0
+    },
+    "placeMode": "rect",
+    "widthMm": 38.0,
+    "heightMm": 44.0,
+    "sizeStated": true
+  },
+  "stackup": {
+    "layers": 2,
+    "thicknessMm": 1.6,
+    "copperOz": 1.0,
+    "material": "FR4",
+    "er": 4.5,
+    "lossTangent": 0.02,
+    "builtLayers": 2
+  },
+  "supply": {
+    "nominalV": 3.7,
+    "maxV": 4.2,
+    "quote": "USB-C charging of protected 1S LiPo; 3.3V regulated logic; charger disabled pending protected battery and charge-rate selection; motor supply unresolved"
+  }
+}
